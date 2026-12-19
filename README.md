@@ -1,6 +1,6 @@
 ![](banner.png)
 
-# 🚀 Hi, I'm yatree
+# 🚀 Hi, I'm Yan.
 ### *Project Manager, Marketer & Full-Stack Developer*
 
 ## 👋 About Me
