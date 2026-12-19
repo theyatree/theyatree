@@ -1,7 +1,7 @@
 ![](banner.png)
 
-# 🚀 Hi, I'm Yan.
-### *Project Manager, Marketer & Full-Stack Developer*
+# 🚀 Hi, I'm Yan Siniauski.
+### *Founder, Project Manager, Marketer & Full-Stack Developer*
 
 ## 👋 About Me
 I balance between technology, business, and marketing. As a founder of **HionStudio**, I manage development workflows, design marketing strategies, and build solutions using AI and modern tech stacks. I specialize in shipping fast, optimizing conversions, and automating routine business processes.
