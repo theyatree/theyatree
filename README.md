@@ -29,6 +29,3 @@ I balance between technology, business, and marketing. As a founder of **HionStu
 * 🖥️ **Automation Software** — High-performance scripts and tools tailored for business marketing needs.
 
 ---
-
-## 🤝 Let's Connect
-* 📱 **Telegram:** https://t.me/trefral
