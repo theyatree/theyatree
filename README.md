@@ -1,31 +1,45 @@
-![](banner.png)
+# Hi, I'm Yan Siniauski
 
-# 🚀 Hi, I'm Yan Siniauski.
-### *Founder, Project Manager, Marketer & Full-Stack Developer*
+### *Founder at BorealSound · Marketing Manager · Audio Software Developer*
 
-## 👋 About Me
-I balance between technology, business, and marketing. As a founder of **HionStudio**, I manage development workflows, design marketing strategies, and build solutions using AI and modern tech stacks. I specialize in shipping fast, optimizing conversions, and automating routine business processes.
-
-### 🌟 Core Expertise
-* 👔 **Project Management:** Leading agile indie teams, product roadmapping, and workflow organization.
-* 📈 **Marketing & Growth:** User acquisition, conversion rate optimization, and brand positioning.
-* 🤖 **AI Integration:** Advanced Prompt Engineering, AI agent workflows, and LLM automation.
-* 💻 **Development:** Building bots, scrapers, and interactive web tools.
+> Building atmospheric audio tools, sleek digital products, and scalable growth strategies. Based in Minsk, Belarus.
 
 ---
 
-## 🧰 Toolbox / Skills
+## About Me
 
-### 🧠 Management & AI
-<code>AI Prompt Engineering</code> <code>Product Marketing</code> <code>Agile / Kanban</code> <code>Git / GitHub</code>
+I operate at the intersection of **audio engineering**, **product management**, and **digital marketing**. As the founder of **[BorealSound](https://github.com)**, I design and ship cross-platform VST3 plugins from initial DSP concept to public release, while building strong brand identities and organic distribution channels.
 
-### 💻 Development Stack
-<code>Python</code> <code>JavaScript</code> <code>Node.js</code> <code>HTML5</code> <code>CSS3</code>
+* **Audio & DSP Engineering:** Crafting real-time sound processors in `C++` and `JUCE` for Windows and macOS.
+* **Product & Launch Strategy:** Turning raw ideas into polished, ready-to-use software products.
+* **Growth & Digital Presence:** Search visibility, `Schema.org` structured metadata, and brand positioning.
+* **AI-Assisted Workflows:** Leveraging LLMs to accelerate prototyping, automation, and execution.
+
+---
+
+## Featured Release
+
+### **SLOAM** *(by BorealSound)*
+> **Free real-time variable-speed, pitch, and tape inertia VST3 processor** designed for ambient, dreamcore, lo-fi, and experimental producers.
+
+* **Platforms:** Windows (64-bit) & macOS (Universal Intel + Apple Silicon)
+* **Key Features:** Smooth speed/pitch shifting (`0.25x – 2.00x`), physical tape inertia slew, warm low-pass distance filter (`AIR`), parallel `MIX`, and instant `FREEZE` tape-stop brake.
+* **Official Showcase:** [borealsound.github.io/SLOAM](https://github.io)
 
 ---
 
-## 🚀 Featured Projects (HionStudio)
-* 🤖 **Telegram/Discord Bots** — Automated management and utility systems for digital communities.
-* 🖥️ **Automation Software** — High-performance scripts and tools tailored for business marketing needs.
+## Tech Stack & Tools
+
+### **Audio & Core Development**
+`C++` `JUCE` `VST3 / DSP` `Python` `JavaScript` `HTML5 / CSS3` `CMake` `Git / GitHub`
+
+### **Product, Marketing & AI**
+`Product Strategy` `Growth Marketing` `SEO & Schema.org` `AI Prompt Engineering`
 
 ---
+
+## Connect
+
+* **Personal Hub & Portfolio:** [theyatree.github.io](https://github.io)
+* **Audio Software Studio:** [github.com](https://github.com)
+* **Plugin Showcase:** [borealsound.github.io/SLOAM](https://github.io)
