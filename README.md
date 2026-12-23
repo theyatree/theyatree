@@ -41,5 +41,4 @@ I operate at the intersection of **audio engineering**, **product management**, 
 ## Connect
 
 * **Personal Hub & Portfolio:** [theyatree.github.io](https://theyatree.github.io/)
-* **Audio Software Studio:** [github.com](https://github.com/BorealSound)
-* **Plugin Showcase:** [borealsound.github.io/SLOAM](https://borealsound.github.io/SLOAM/)
+* **Audio Software Studio:** [https://github.com/BorealSound](https://github.com/BorealSound)
